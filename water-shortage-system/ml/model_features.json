@@ -1,0 +1,16 @@
+{
+    "features": [
+        "water_level_m3",
+        "inflow_m3",
+        "consumption_m3",
+        "rainfall_mm",
+        "temperature_c",
+        "humidity_pct",
+        "dry_days",
+        "level_change_3d_m3",
+        "level_change_7d_m3",
+        "inflow_change_3d_m3",
+        "demand_change_7d_pct",
+        "previous_shortage"
+    ]
+}
